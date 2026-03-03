@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IntegrationDemo.Integration/IntegrationDemo.Integration.csproj" Id="96903328-22cc-47a4-9604-fdb7bf822e33" />
+  <Project Path="src/IntegrationDemo.Data/IntegrationDemo.Data.csproj" Id="94d236b2-bc9a-4952-8316-e50e7b37d74d" />
+  <Project Path="src/IntegrationDemo.Worker/IntegrationDemo.Worker.csproj" Id="8bb541da-a85c-42fe-9be6-63dcc7c18067" />
+</Solution>
